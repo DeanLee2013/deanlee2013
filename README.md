@@ -1,4 +1,4 @@
-### Hi there 👋
+### Hi there 👋 Software Engineer | Contributing to open source & civic tech. Turning ideas into code.
 
 <!--
 **DeanLee2013/deanlee2013** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
